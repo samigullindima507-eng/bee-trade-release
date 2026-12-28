@@ -1,2 +1,15 @@
-# bee-trade-release
-BeeTrade public release with VPS prices; no personal config or credentials
+# BeeTrade releases
+
+```lua
+loadstring(game:HttpGet("https://github.com/samigullindima507-eng/bee-trade-release/releases/latest/download/script.lua"))()
+```
+
+The release configures the public HTTPS VPS price catalogue automatically. No GitHub
+token, local bridge or running Windows PC is required. Roblox and the executor still
+run on the playing device. A fresh device needs the executor's HTTP and file APIs.
+Android executor compatibility and the mobile interface have not been verified on hardware.
+
+Version1.10.25, mobile packaging1. Personal presets, account files, private service keys
+and upstream proxy credentials are excluded. Existing local settings are retained.
+The public price catalogue has request limits; private endpoint access is not included.
+Keep the device clock synchronized for the script's existing price freshness checks.
