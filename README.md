@@ -9,7 +9,7 @@ token, local bridge or running Windows PC is required. Roblox and the executor s
 run on the playing device. A fresh device needs the executor's HTTP and file APIs.
 Android executor compatibility and the mobile interface have not been verified on hardware.
 
-Version1.10.27, compact menu with a corner toggle and scrollable phone/PC settings. Personal presets, account files, private service keys
+Version1.10.28, a separate square diagnostics console and restored star menu launcher. Personal presets, account files, private service keys
 and upstream proxy credentials are excluded. Existing local settings are retained.
 The public price catalogue has request limits; private endpoint access is not included.
 Keep the device clock synchronized for the script's existing price freshness checks.
