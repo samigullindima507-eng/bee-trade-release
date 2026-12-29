@@ -9,8 +9,8 @@ token, local bridge or running Windows PC is required. Roblox and the executor s
 run on the playing device. A fresh device needs the executor's HTTP and file APIs.
 Android executor compatibility and the mobile interface have not been verified on hardware.
 
-Version1.10.35 replaces contextual question buttons with a dedicated scrollable Help
-section in the main menu. Trading behavior is retained. Personal presets, account files, private service keys
+Version1.10.36 gives the Help section an explicit measured scrolling canvas,
+including resize and overscroll handling. Trading behavior is retained. Personal presets, account files, private service keys
 and upstream proxy credentials are excluded. Existing local settings are retained.
 The public price catalogue has request limits; private endpoint access is not included.
 Keep the device clock synchronized for the script's existing price freshness checks.
