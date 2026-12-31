@@ -9,7 +9,7 @@ token, local bridge or running Windows PC is required. Roblox and the executor s
 run on the playing device. A fresh device needs the executor's HTTP and file APIs.
 Android executor compatibility and the mobile interface have not been verified on hardware.
 
-Version 1.10.44 makes graphics setup nonblocking, clarifies settings labels and repairs policy-cancel timing.
+Version 1.10.45 adds opt-in visual decoration removal, groups Diagnostics controls and repairs voucher replanning after a signal acknowledgment.
 Payment negotiation preserves the main merchandise while partial payment grows.
 Outgoing Beequips stay disabled by default.
 Personal presets, account files, private service keys
