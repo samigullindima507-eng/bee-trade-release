@@ -9,7 +9,8 @@ token, local bridge or running Windows PC is required. Roblox and the executor s
 run on the playing device. A fresh device needs the executor's HTTP and file APIs.
 Android executor compatibility and the mobile interface have not been verified on hardware.
 
-Version 1.10.51 restores the Copy JSON and To file configuration button labels.
+Version 1.10.52 checks all outgoing copies before auto-accepting, including manually added items.
+Green Plus can request missing sticker payment when free Beequip extras are permitted; their value remains excluded.
 Configuration behavior is unchanged. The effect-safety and log-storage changes from 1.10.50 remain included.
 Native crash resolution remains unverified. Previously deleted components require a normal rejoin.
 Payment negotiation preserves the main merchandise while partial payment grows.
